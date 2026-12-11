@@ -1,0 +1,22 @@
+# Dependencies & build output
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Test & coverage artifacts
+coverage/
+playwright-report/
+test-results/
+
+# Editor / OS files
+.DS_Store
+Thumbs.db
+*.log
+
+.vercel
